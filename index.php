@@ -47,7 +47,7 @@ $estado = $_GET['estado'] ?? '';
             </p>
 
             <h1>
-                INVENTARIO
+                INVENTARIO MI TIENDA
             </h1>
 
             <p>
